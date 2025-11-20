@@ -1,5 +1,10 @@
 import pytest
-from src.ngram_model import TrigramModel
+
+# simple import shim so tests that import "src.ngram_model" find the implemented class
+from ml_assignment.src.ngram_model import TrigramModel
+
+__all__ = ["TrigramModel"]
+
 
 def test_fit_and_generate():
     model = TrigramModel()
